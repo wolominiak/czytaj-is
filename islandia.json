@@ -6,12 +6,6 @@
     "image": "https://ecsmedia.pl/cir/b/blackout-island-ZDJECIE_OKLADKI_PRZOD_DUZY/1534/15339376144441534.webp"
   },
   {
-    "title": "Wyspa",
-    "author": "Björnsdóttir",
-    "ean": "p1179986438",
-    "image": "https://ecsmedia.pl/cir/b/wyspa-ZDJECIE_OKLADKI_PRZOD_DUZY/2099/15160306924172099.webp"
-  },
-  {
     "title": "Święte słowo",
     "author": "Björnsdóttir",
     "ean": "p1236362799",
@@ -40,6 +34,12 @@
     "author": "Björnsdóttir",
     "ean": "p1690921857",
     "image": "https://ecsmedia.pl/cir/b/350-roslin-ogrodowych-2025/12/01/1391032182196487950/2039bfe7982b4d2fb83b85aa6f7e84c1.webp"
+  },
+  {
+    "title": "Mozart: Violin Sonatas K305, 376 & 402",
+    "author": "Bragi",
+    "ean": "p1128776033",
+    "image": "https://ecsmedia.pl/cir/b/mozart-violin-sonatas-k305-376-402-ZDJECIE_OKLADKI_PRZOD_DUZY/1071/15549947490301071.webp"
   },
   {
     "title": "Kata",
@@ -124,12 +124,6 @@
     "author": "Helgason",
     "ean": "p1080445499",
     "image": "https://ecsmedia.pl/cir/b/kobieta-w-1000-c-ZDJECIE_OKLADKI_PRZOD_DUZY/2199/14649053113972199.webp"
-  },
-  {
-    "title": "101 Reykjavik",
-    "author": "Helgason",
-    "ean": "p1480093559",
-    "image": "https://ecsmedia.pl/cir/b/101-reykjavik-2621036909703416352/1164e4d7005c418c89befed0519fa85c.webp"
   },
   {
     "title": "101 Reykjavik - ebook epub",
@@ -303,7 +297,7 @@
     "title": "Plaże cudów. Tom 11 - ebook mobi",
     "author": "Indriðason",
     "ean": "p1332887118",
-    "image": "https://ecsmedia.pl/c/plaze-cudow-tom-11-ebook-mobi-b-iext187679269.jpg"
+    "image": "https://ecsmedia.pl/cir/b/plaze-cudow-tom-11-ebook-mobi-2072626583733357134/2b7d4ea977eb45859146ff45ea68b13f.webp"
   },
   {
     "title": "Plaże cudów. Tom 11 - ebook epub",
@@ -732,12 +726,6 @@
     "image": "https://ecsmedia.pl/cir/b/odziedziczone-zlo-freyja-i-huldar-tom-1-5778489316705913802/1956670b3ce04f22b79a5c3837d81684.webp"
   },
   {
-    "title": "Diabelska lalka",
-    "author": "Sigurðardóttir",
-    "ean": "p1709553831",
-    "image": "https://ecsmedia.pl/cir/b/diabelska-lalka-2026/02/05/190324162055717527/0c9ad3d0093e452894a000e69493329f.webp"
-  },
-  {
     "title": "Złe decyzje",
     "author": "Sigurðardóttir",
     "ean": "p1720589983",
@@ -768,18 +756,6 @@
     "image": "https://ecsmedia.pl/cir/b/spojrz-na-mnie-thora-tom-5-ZDJECIE_OKLADKI_PRZOD_DUZY/8477/14700467869318477.webp"
   },
   {
-    "title": "Dissonance, płyta winylowa",
-    "author": "Sigurðsson",
-    "ean": "p1144176321",
-    "image": "https://ecsmedia.pl/cir/b/dissonance-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/9636/15556647293809636.webp"
-  },
-  {
-    "title": "Draumalandio",
-    "author": "Sigurðsson",
-    "ean": "p1281373412",
-    "image": "https://ecsmedia.pl/cir/b/draumalandio-ZDJECIE_OKLADKI_PRZOD_DUZY/0869/16313726077870869.webp"
-  },
-  {
     "title": "Smutek aniołów",
     "author": "Stefánsson",
     "ean": "p1103919538",
@@ -804,22 +780,10 @@
     "image": "https://ecsmedia.pl/cir/b/darkest-hour-original-motion-picture-soundtrack-416622918136253291/04f7d962ada84a16ad691d9ac54c128e.webp"
   },
   {
-    "title": "Debussy / Rameau",
-    "author": "Ólafsson",
-    "ean": "p1240521520",
-    "image": "https://ecsmedia.pl/cir/b/debussy-rameau-ZDJECIE_OKLADKI_PRZOD_DUZY/6592/15849661149306592.webp"
-  },
-  {
     "title": "Mozart & Contemporaries",
     "author": "Ólafsson",
     "ean": "p1279886755",
     "image": "https://ecsmedia.pl/cir/b/mozart-contemporaries-2255738/195126a43bad4aa5bf8137700521a5af.webp"
-  },
-  {
-    "title": "Skeylja, płyta winylowa",
-    "author": "Ólafsson",
-    "ean": "p1284561869",
-    "image": "https://ecsmedia.pl/cir/b/skeylja-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/8550/16372465432348550.webp"
   },
   {
     "title": "Goldberg Variations, płyta winylowa",
@@ -832,12 +796,6 @@
     "author": "Ólafsson",
     "ean": "p1412133353",
     "image": "https://ecsmedia.pl/cir/b/goldberg-variations-1729764047664988317/ed2914b6330b4776b0f485a56d735652.webp"
-  },
-  {
-    "title": "Goldberg Variations (przeźroczysty winyl), płyta winylowa",
-    "author": "Ólafsson",
-    "ean": "p1412844510",
-    "image": "https://ecsmedia.pl/cir/b/goldberg-variations-przezroczysty-winyl-plyta-winylowa-6846758433924729005/c3ed074c8acc4e74b3168e265226ca56.webp"
   },
   {
     "title": "Olafsson,Vikingur: Vikingur Olafsson - Debussy/Rameau, płyta winylowa",
