@@ -36,12 +36,6 @@
     "image": "https://ecsmedia.pl/cir/b/350-roslin-ogrodowych-2025/12/01/1391032182196487950/2039bfe7982b4d2fb83b85aa6f7e84c1.webp"
   },
   {
-    "title": "Mozart: Violin Sonatas K305, 376 & 402",
-    "author": "Bragi",
-    "ean": "p1128776033",
-    "image": "https://ecsmedia.pl/cir/b/mozart-violin-sonatas-k305-376-402-ZDJECIE_OKLADKI_PRZOD_DUZY/1071/15549947490301071.webp"
-  },
-  {
     "title": "Kata",
     "author": "Bragi",
     "ean": "p1221934024",
@@ -126,6 +120,12 @@
     "image": "https://ecsmedia.pl/cir/b/kobieta-w-1000-c-ZDJECIE_OKLADKI_PRZOD_DUZY/2199/14649053113972199.webp"
   },
   {
+    "title": "101 Reykjavik",
+    "author": "Helgason",
+    "ean": "p1480093559",
+    "image": "https://ecsmedia.pl/cir/b/101-reykjavik-2621036909703416352/1164e4d7005c418c89befed0519fa85c.webp"
+  },
+  {
     "title": "101 Reykjavik - ebook epub",
     "author": "Helgason",
     "ean": "p1510168459",
@@ -135,7 +135,7 @@
     "title": "101 Reykjavik - ebook mobi",
     "author": "Helgason",
     "ean": "p1511550259",
-    "image": "https://ecsmedia.pl/c/101-reykjavik-ebook-mobi-b-iext209321301.jpg"
+    "image": "https://ecsmedia.pl/cir/b/101-reykjavik-ebook-mobi-3834415715157558780/de82eb9e80e14a7493851356f75abf6e.webp"
   },
   {
     "title": "Grobowa cisza. Erlendur Sveinsson. Tom 2",
@@ -183,7 +183,7 @@
     "title": "Hipotermia. Komisarz Erlendur Sveinsson. Tom 8 - ebook mobi",
     "author": "Indriðason",
     "ean": "p1128147860",
-    "image": "https://ecsmedia.pl/c/hipotermia-komisarz-erlendur-sveinsson-tom-8-ebook-mobi-b-iext207805119.jpg"
+    "image": "https://ecsmedia.pl/cir/b/hipotermia-komisarz-erlendur-sveinsson-tom-8-ebook-mobi-4824699811471641743/5f671095f0134f43839ebc43b9b5187b.webp"
   },
   {
     "title": "Ciemna rzeka. Komisarz Erlendur Sveinsson. Tom 9 - ebook mobi",
@@ -672,6 +672,12 @@
     "image": "https://ecsmedia.pl/cir/b/konsekwencje-freyja-i-huldar-tom-6-7703125056214747423/9216321a4b2e424b921ad3e6aca7110c.webp"
   },
   {
+    "title": "Wzgórze Wisielców. Freyja i Huldar. Tom 4",
+    "author": "Sigurðardóttir",
+    "ean": "p1381395156",
+    "image": "https://ecsmedia.pl/cir/b/wzgorze-wisielcow-freyja-i-huldar-tom-4-7791973703981812425/435b978f888e42ba889c330419e64e57.webp"
+  },
+  {
     "title": "Konsekwencje - ebook epub",
     "author": "Sigurðardóttir",
     "ean": "p1384852740",
@@ -700,6 +706,12 @@
     "author": "Sigurðardóttir",
     "ean": "p1536899133",
     "image": "https://ecsmedia.pl/cir/b/znikad-pomocy-ebook-epub-7130196491979148529/db61b8483002481195b74fc4e86c45aa.webp"
+  },
+  {
+    "title": "The Prey",
+    "author": "Sigurðardóttir",
+    "ean": "p1545467884",
+    "image": "https://ecsmedia.pl/cir/b/the-prey-6320078913073529789/fdf7d5e1f0d247d2aa08783bf7730ad2.webp"
   },
   {
     "title": "Znikąd pomocy - audiobook",
@@ -742,6 +754,18 @@
     "author": "Sigurðardóttir",
     "ean": "prod61040057",
     "image": "https://ecsmedia.pl/cir/b/spojrz-na-mnie-thora-tom-5-ZDJECIE_OKLADKI_PRZOD_DUZY/8477/14700467869318477.webp"
+  },
+  {
+    "title": "Dissonance, płyta winylowa",
+    "author": "Sigurðsson",
+    "ean": "p1144176321",
+    "image": "https://ecsmedia.pl/cir/b/dissonance-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/9636/15556647293809636.webp"
+  },
+  {
+    "title": "Draumalandio",
+    "author": "Sigurðsson",
+    "ean": "p1281373412",
+    "image": "https://ecsmedia.pl/cir/b/draumalandio-ZDJECIE_OKLADKI_PRZOD_DUZY/0869/16313726077870869.webp"
   },
   {
     "title": "Smutek aniołów",
@@ -790,6 +814,12 @@
     "author": "Ólafsson",
     "ean": "p1279886755",
     "image": "https://ecsmedia.pl/cir/b/mozart-contemporaries-2255738/195126a43bad4aa5bf8137700521a5af.webp"
+  },
+  {
+    "title": "Skeylja, płyta winylowa",
+    "author": "Ólafsson",
+    "ean": "p1284561869",
+    "image": "https://ecsmedia.pl/cir/b/skeylja-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/8550/16372465432348550.webp"
   },
   {
     "title": "From Afar",
