@@ -84,12 +84,6 @@
     "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-pdf-2026/06/02/8868788605682335911/38d7cc7c43834d6187975c8c46272b50.webp"
   },
   {
-    "title": "Pro Microsoft Power BI Administration [DRM] - ebook EPUB",
-    "author": "Gunnarsson",
-    "ean": "p1745889761",
-    "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-epub-2026/06/02/4752270449440606263/8ecfb26ff18142be89d1c67bc5f70e10.webp"
-  },
-  {
     "title": "Adwent",
     "author": "Gunnarsson",
     "ean": "p1777195991",
@@ -414,12 +408,6 @@
     "image": "https://ecsmedia.pl/cir/b/wyspa-diabla-ZDJECIE_OKLADKI_PRZOD_DUZY/5622/15744174403145622.webp"
   },
   {
-    "title": "Złota wyspa",
-    "author": "Kárason",
-    "ean": "p1240852536",
-    "image": "https://ecsmedia.pl/cir/b/zlota-wyspa-ZDJECIE_OKLADKI_PRZOD_DUZY/7189/15856609142867189.webp"
-  },
-  {
     "title": "Ziemia przyobiecana - ebook PDF",
     "author": "Kárason",
     "ean": "p1256834939",
@@ -609,7 +597,7 @@
     "title": "Rozgrzeszenie - ebook mobi",
     "author": "Sigurðardóttir",
     "ean": "p1243614292",
-    "image": "https://ecsmedia.pl/c/rozgrzeszenie-ebook-mobi-b-iext232534994.jpg"
+    "image": "https://ecsmedia.pl/cir/b/rozgrzeszenie-ebook-mobi-1492698/fb6c2152c9e74525a503487215ef12a7.webp"
   },
   {
     "title": "Porachunki - audiobook",
@@ -738,12 +726,6 @@
     "image": "https://ecsmedia.pl/cir/b/zle-decyzje-audiobook-2026/07/10/5893811993978750905/e814e387b18c4d75b2d9ce4342637f32.webp"
   },
   {
-    "title": "Weź moją duszę. Thora. Tom 2",
-    "author": "Sigurðardóttir",
-    "ean": "prod570113",
-    "image": "https://ecsmedia.pl/cir/b/wez-moja-dusze-thora-tom-2-ZDJECIE_OKLADKI_PRZOD_DUZY/6348/14635039504886348.webp"
-  },
-  {
     "title": "Thora. Tom 4. Lód w żyłach",
     "author": "Sigurðardóttir",
     "ean": "prod58260098",
@@ -796,6 +778,12 @@
     "author": "Ólafsson",
     "ean": "p1212180056",
     "image": "https://ecsmedia.pl/cir/b/johann-sebastian-bach-ZDJECIE_OKLADKI_PRZOD_DUZY/7177/16155354611937177.webp"
+  },
+  {
+    "title": "Debussy / Rameau",
+    "author": "Ólafsson",
+    "ean": "p1240521520",
+    "image": "https://ecsmedia.pl/cir/b/debussy-rameau-ZDJECIE_OKLADKI_PRZOD_DUZY/6592/15849661149306592.webp"
   },
   {
     "title": "Reflections",
