@@ -54,6 +54,12 @@
     "image": "https://ecsmedia.pl/cir/b/solar-plexus-ebook-epub-7753123002532053652/9c843a41cc8e489f9ba41674d291572e.webp"
   },
   {
+    "title": "Beethoven: String Quartets, Op. 74 & Op. 130",
+    "author": "Bragi",
+    "ean": "p1403802530",
+    "image": "https://ecsmedia.pl/cir/b/beethoven-string-quartets-op-74-op-130-2408619538914361620/a35a0ecd7eca412b9e6f5efc7452e490.webp"
+  },
+  {
     "title": "Klawiatura mechaniczna bezprzewodowa gamingowa Redragon Bragi K688GB-RGB-PRO 96% Dragon Growl Switch",
     "author": "Bragi",
     "ean": "p1592662793",
@@ -66,16 +72,40 @@
     "image": "https://ecsmedia.pl/cir/b/smells-like-spells-norse-magic-bragi-paleczki-zapachowe-inspiration-creativity-50-g-3287239663850637415/dcf1299a52314fb29b739ecbd7368b16.webp"
   },
   {
+    "title": "Beethoven: String Quartets, Op. 59 Nos. 1 & 2",
+    "author": "Bragi",
+    "ean": "p1712041530",
+    "image": "https://ecsmedia.pl/cir/b/beethoven-string-quartets-op-59-nos-1-2-2026/02/12/1315353054306518832/00644015c2d444a79563c3e59d2f994e.webp"
+  },
+  {
+    "title": "Beethoven: Violin Sonatas Op. 12 & Op. 24",
+    "author": "Bragi",
+    "ean": "p1722537595",
+    "image": "https://ecsmedia.pl/cir/b/beethoven-violin-sonatas-op-12-op-24-2026/03/19/8293290565088396207/8155b3960f5749f3ba227a4c98acd80b.webp"
+  },
+  {
     "title": "Mozart: The Complete Violin Sonatas",
     "author": "Bragi",
     "ean": "p1775647153",
     "image": "https://ecsmedia.pl/cir/b/mozart-the-complete-violin-sonatas-2026/08/21/807749077483930158/4bb21ad9c6d140c7827494b9dc496350.webp"
   },
   {
+    "title": "Beethoven: The Violin Sonatas II",
+    "author": "Bragi",
+    "ean": "p1840407541",
+    "image": "https://ecsmedia.pl/cir/b/beethoven-the-violin-sonatas-ii-2026/11/17/3320290939557661642/b629815e138246639d078c09f982ce94.webp"
+  },
+  {
     "title": "Dzieła",
     "author": "Bragi",
     "ean": "prod3790035",
     "image": "https://ecsmedia.pl/cir/b/dziela-ZDJECIE_OKLADKI_PRZOD_DUZY/4656/14700544784724656.webp"
+  },
+  {
+    "title": "Weinberg: Orchestral Works. Volume 4",
+    "author": "Gunnarsson",
+    "ean": "p1049606352",
+    "image": "https://ecsmedia.pl/cir/b/weinberg-orchestral-works-volume-4-ZDJECIE_OKLADKI_PRZOD_DUZY/4947/15549814440784947.webp"
   },
   {
     "title": "Pro Microsoft Power BI Administration [DRM] - ebook PDF",
@@ -106,6 +136,12 @@
     "author": "Gunnarsson",
     "ean": "p1838404684",
     "image": "https://ecsmedia.pl/cir/b/adwent-2026/11/16/5608872259494825534/d76aeb6ccfbc460f8d72d9d45974210b.webp"
+  },
+  {
+    "title": "Weinberg Concertos",
+    "author": "Gunnarsson",
+    "ean": "prod1210845",
+    "image": "https://ecsmedia.pl/cir/b/weinberg-concertos-ZDJECIE_OKLADKI_PRZOD_DUZY/4876/15549810358934876.webp"
   },
   {
     "title": "Kobieta w 1000°C",
@@ -756,12 +792,6 @@
     "image": "https://ecsmedia.pl/cir/b/czarna-msza-2025/12/02/1866384902969969046/a20875d05a0d43979bd65be230b3b985.webp"
   },
   {
-    "title": "Ciche kroki na schodach",
-    "author": "Ægisdóttir",
-    "ean": "p1292811495",
-    "image": "https://ecsmedia.pl/cir/b/ciche-kroki-na-schodach-2715896798392370822/147b082aba0e4b00b6dd607087d612fa.webp"
-  },
-  {
     "title": "Darkest Hour (Original Motion Picture Soundtrack)",
     "author": "Ólafsson",
     "ean": "p1179629737",
@@ -778,12 +808,6 @@
     "author": "Ólafsson",
     "ean": "p1240521520",
     "image": "https://ecsmedia.pl/cir/b/debussy-rameau-ZDJECIE_OKLADKI_PRZOD_DUZY/6592/15849661149306592.webp"
-  },
-  {
-    "title": "Reflections",
-    "author": "Ólafsson",
-    "ean": "p1264859182",
-    "image": "https://ecsmedia.pl/cir/b/reflections-ZDJECIE_OKLADKI_PRZOD_DUZY/0378/16148963560650378.webp"
   },
   {
     "title": "Reflections, płyta winylowa",
@@ -874,5 +898,11 @@
     "author": "Ólafsson",
     "ean": "p1815863019",
     "image": "https://ecsmedia.pl/cir/b/continuum-ii-2026/10/22/1809316783673066597/7ab66ca56e6b4519915aa68fcfb1d9cd.webp"
+  },
+  {
+    "title": "Adams: After The Fall",
+    "author": "Ólafsson",
+    "ean": "p1883637662",
+    "image": "https://ecsmedia.pl/cir/b/adams-after-the-fall-2026/12/21/4126179328278610422/fc693dc502d04553883707c385a8eab6.webp"
   }
 ]
