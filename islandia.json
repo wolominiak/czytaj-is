@@ -114,16 +114,16 @@
     "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-pdf-2026/06/02/8868788605682335911/38d7cc7c43834d6187975c8c46272b50.webp"
   },
   {
+    "title": "Pro Microsoft Power BI Administration [DRM] - ebook EPUB",
+    "author": "Gunnarsson",
+    "ean": "p1745889761",
+    "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-epub-2026/06/02/4752270449440606263/8ecfb26ff18142be89d1c67bc5f70e10.webp"
+  },
+  {
     "title": "Adwent",
     "author": "Gunnarsson",
     "ean": "p1777195991",
     "image": "https://ecsmedia.pl/cir/b/adwent-2026/08/24/5281281514155819803/9f4711053d4a4093a9b093ffa4fe836c.webp"
-  },
-  {
-    "title": "Adwent - audiobook",
-    "author": "Gunnarsson",
-    "ean": "p1810073356",
-    "image": "https://ecsmedia.pl/cir/b/adwent-audiobook-2026/10/16/8539518403698575539/fd77f0f7681b42968e07f498214b0c42.webp"
   },
   {
     "title": "Adwent - ebook MOBI",
@@ -552,12 +552,6 @@
     "image": "https://ecsmedia.pl/cir/b/statek-smierci-thora-tom-6-ZDJECIE_OKLADKI_PRZOD_DUZY/4748/14702687477064748.webp"
   },
   {
-    "title": "Thora. Tom 3. W proch się obrócisz",
-    "author": "Sigurðardóttir",
-    "ean": "p1098813923",
-    "image": "https://ecsmedia.pl/cir/b/thora-tom-3-w-proch-sie-obrocisz-ZDJECIE_OKLADKI_PRZOD_DUZY/7257/14702702081317257.webp"
-  },
-  {
     "title": "Thora. Tom 1. Trzeci znak",
     "author": "Sigurðardóttir",
     "ean": "p1098814029",
@@ -792,28 +786,22 @@
     "image": "https://ecsmedia.pl/cir/b/czarna-msza-2025/12/02/1866384902969969046/a20875d05a0d43979bd65be230b3b985.webp"
   },
   {
+    "title": "Ciche kroki na schodach",
+    "author": "Ægisdóttir",
+    "ean": "p1292811495",
+    "image": "https://ecsmedia.pl/cir/b/ciche-kroki-na-schodach-2715896798392370822/147b082aba0e4b00b6dd607087d612fa.webp"
+  },
+  {
     "title": "Darkest Hour (Original Motion Picture Soundtrack)",
     "author": "Ólafsson",
     "ean": "p1179629737",
     "image": "https://ecsmedia.pl/cir/b/darkest-hour-original-motion-picture-soundtrack-416622918136253291/04f7d962ada84a16ad691d9ac54c128e.webp"
   },
   {
-    "title": "Johann Sebastian Bach",
-    "author": "Ólafsson",
-    "ean": "p1212180056",
-    "image": "https://ecsmedia.pl/cir/b/johann-sebastian-bach-ZDJECIE_OKLADKI_PRZOD_DUZY/7177/16155354611937177.webp"
-  },
-  {
     "title": "Debussy / Rameau",
     "author": "Ólafsson",
     "ean": "p1240521520",
     "image": "https://ecsmedia.pl/cir/b/debussy-rameau-ZDJECIE_OKLADKI_PRZOD_DUZY/6592/15849661149306592.webp"
-  },
-  {
-    "title": "Reflections, płyta winylowa",
-    "author": "Ólafsson",
-    "ean": "p1264859207",
-    "image": "https://ecsmedia.pl/cir/b/reflections-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/0380/16148963694460380.webp"
   },
   {
     "title": "Mozart & Contemporaries",
@@ -826,12 +814,6 @@
     "author": "Ólafsson",
     "ean": "p1284561869",
     "image": "https://ecsmedia.pl/cir/b/skeylja-plyta-winylowa-ZDJECIE_OKLADKI_PRZOD_DUZY/8550/16372465432348550.webp"
-  },
-  {
-    "title": "From Afar",
-    "author": "Ólafsson",
-    "ean": "p1336053490",
-    "image": "https://ecsmedia.pl/cir/b/from-afar-0/e3a3e09ef87642d280078f99cd3b381a.webp"
   },
   {
     "title": "From Afar, płyta winylowa",
@@ -850,12 +832,6 @@
     "author": "Ólafsson",
     "ean": "p1412133353",
     "image": "https://ecsmedia.pl/cir/b/goldberg-variations-1729764047664988317/ed2914b6330b4776b0f485a56d735652.webp"
-  },
-  {
-    "title": "Goldberg Variations (przeźroczysty winyl), płyta winylowa",
-    "author": "Ólafsson",
-    "ean": "p1412844510",
-    "image": "https://ecsmedia.pl/cir/b/goldberg-variations-przezroczysty-winyl-plyta-winylowa-6846758433924729005/c3ed074c8acc4e74b3168e265226ca56.webp"
   },
   {
     "title": "Olafsson,Vikingur: Vikingur Olafsson - Debussy/Rameau, płyta winylowa",
