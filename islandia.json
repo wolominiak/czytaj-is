@@ -114,16 +114,16 @@
     "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-pdf-2026/06/02/8868788605682335911/38d7cc7c43834d6187975c8c46272b50.webp"
   },
   {
-    "title": "Pro Microsoft Power BI Administration [DRM] - ebook EPUB",
-    "author": "Gunnarsson",
-    "ean": "p1745889761",
-    "image": "https://ecsmedia.pl/cir/b/pro-microsoft-power-bi-administration-drm-ebook-epub-2026/06/02/4752270449440606263/8ecfb26ff18142be89d1c67bc5f70e10.webp"
-  },
-  {
     "title": "Adwent",
     "author": "Gunnarsson",
     "ean": "p1777195991",
     "image": "https://ecsmedia.pl/cir/b/adwent-2026/08/24/5281281514155819803/9f4711053d4a4093a9b093ffa4fe836c.webp"
+  },
+  {
+    "title": "Adwent - audiobook",
+    "author": "Gunnarsson",
+    "ean": "p1810073356",
+    "image": "https://ecsmedia.pl/cir/b/adwent-audiobook-2026/10/16/8539518403698575539/fd77f0f7681b42968e07f498214b0c42.webp"
   },
   {
     "title": "Adwent - ebook MOBI",
@@ -522,18 +522,6 @@
     "image": "https://ecsmedia.pl/cir/b/historia-blekitnej-planety-ZDJECIE_OKLADKI_PRZOD_DUZY/4334/14635593874294334.webp"
   },
   {
-    "title": "O czasie i wodzie - ebook epub",
-    "author": "Magnason",
-    "ean": "p1246271131",
-    "image": "https://ecsmedia.pl/cir/b/o-czasie-i-wodzie-ebook-epub-1571958/43c8ff81736649b192dfd807f13bf666.webp"
-  },
-  {
-    "title": "O czasie i wodzie - ebook mobi",
-    "author": "Magnason",
-    "ean": "p1246271317",
-    "image": "https://ecsmedia.pl/cir/b/o-czasie-i-wodzie-ebook-mobi-1571965/b609182c42e14ebf90eda4c55623b6f6.webp"
-  },
-  {
     "title": "Thora. Tom 2. Weź moją duszę",
     "author": "Sigurðardóttir",
     "ean": "p1044929443",
@@ -786,12 +774,6 @@
     "image": "https://ecsmedia.pl/cir/b/czarna-msza-2025/12/02/1866384902969969046/a20875d05a0d43979bd65be230b3b985.webp"
   },
   {
-    "title": "Ciche kroki na schodach",
-    "author": "Ægisdóttir",
-    "ean": "p1292811495",
-    "image": "https://ecsmedia.pl/cir/b/ciche-kroki-na-schodach-2715896798392370822/147b082aba0e4b00b6dd607087d612fa.webp"
-  },
-  {
     "title": "Darkest Hour (Original Motion Picture Soundtrack)",
     "author": "Ólafsson",
     "ean": "p1179629737",
@@ -880,5 +862,11 @@
     "author": "Ólafsson",
     "ean": "p1883637662",
     "image": "https://ecsmedia.pl/cir/b/adams-after-the-fall-2026/12/21/4126179328278610422/fc693dc502d04553883707c385a8eab6.webp"
+  },
+  {
+    "title": "Adams: After The Fall, płyta winylowa",
+    "author": "Ólafsson",
+    "ean": "p1883649065",
+    "image": "https://ecsmedia.pl/cir/b/adams-after-the-fall-plyta-winylowa-2026/12/21/7809293121440075285/9e9024b8a1624fddaf1cf5cec694a637.webp"
   }
 ]
